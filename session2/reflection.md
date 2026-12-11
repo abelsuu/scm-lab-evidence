@@ -1,8 +1,8 @@
-\# Session 2 Reflection
+# Session 2 Reflection
 
 
 
-\## Q1. How do Issues and pull requests together support change control?
+## Q1. How do Issues and pull requests together support change control?
 
 
 
@@ -10,7 +10,7 @@ The Issue acts as the change request: issue #1 recorded why the traceability tem
 
 
 
-\## Q2. Why did the conflict in Part 4 happen, and how could a team reduce such conflicts?
+## Q2. Why did the conflict in Part 4 happen, and how could a team reduce such conflicts?
 
 
 
@@ -18,7 +18,7 @@ The conflict happened because branch-a and branch-b both started from the same c
 
 
 
-\## Q3. What would be lost if people merged straight into main without a pull request?
+## Q3. What would be lost if people merged straight into main without a pull request?
 
 
 
